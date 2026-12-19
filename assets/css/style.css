@@ -19,3 +19,98 @@
 .contact-details{display:flex;flex-direction:column;border-top:1px solid var(--line)}.contact-row{display:grid;grid-template-columns:44px 1fr 20px;align-items:center;gap:15px;padding:22px 0;border-bottom:1px solid var(--line)}.contact-icon{width:38px;height:38px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:18px}.contact-row small{display:block;font-size:8px;letter-spacing:.2em;color:var(--muted);margin-bottom:7px}.contact-row strong{font-size:14px;font-weight:500;overflow-wrap:anywhere}.contact-row>b{color:var(--gold);font-size:17px;font-weight:400}.social-block{padding-top:32px}.social-links{display:flex;gap:25px;flex-wrap:wrap}.social-links a{display:inline-flex;align-items:center;gap:9px;font-size:11px;color:var(--muted)}.social-links svg{width:18px;height:18px}.social-links a[aria-label="Instagram"] svg{color:#E4405F}.social-links a[aria-label="TikTok"] svg{color:#FE2C55}.social-links a[aria-label="Facebook"] svg{color:#1877F2}
 @media(max-width:760px){.site-header{padding:0 6%}.primary-nav{gap:22px}.page-hero{padding:78px 7% 65px}.page-content{padding:65px 7% 80px}.about-profile,.judging,.contact-page-content{grid-template-columns:1fr;gap:25px}.about-profile{padding-bottom:50px}.about-section{padding:48px 0}.site-footer{padding:25px 7%}}
 @media(max-width:560px){.page-hero h1{font-size:clamp(54px,13vw,78px)}.page-content{padding-top:52px}.title-list article{grid-template-columns:85px 1fr;gap:12px;padding:16px 0}.title-list h3{font-size:16px}.contact-row{grid-template-columns:38px minmax(0,1fr) 16px;gap:12px}.contact-row strong{font-size:12px}.social-links{gap:18px}.site-footer{align-items:flex-start;flex-direction:column}.site-footer>p{margin:0}}
+
+
+/* Runway editorial direction */
+:root{
+  color-scheme:dark;
+  --bg:#101014;
+  --surface:#19171c;
+  --text:#f0eceb;
+  --muted:#aaa2a5;
+  --line:#393138;
+  --gold:#9b5267;
+  --header:rgba(16,16,20,.95);
+}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#e9e4e3;
+  --surface:#ded6d6;
+  --text:#21191d;
+  --muted:#71676b;
+  --line:#c9bdc0;
+  --gold:#78394e;
+  --header:rgba(233,228,227,.95);
+}
+.site-header{border-bottom-color:var(--line)}
+.wordmark span,.footer-mark span{color:var(--gold)}
+.primary-nav>a:hover,.primary-nav>a[aria-current=page]{color:var(--text)}
+.theme-toggle:hover{border-color:var(--gold)}
+.hero{
+  min-height:720px;
+  padding:52px 0 58px 9%;
+  grid-template-columns:.82fr 1.18fr;
+  gap:5%;
+  overflow:hidden;
+}
+.hero-copy{position:relative;z-index:1;padding-bottom:28px}
+.hero h1{
+  font-size:clamp(62px,8.2vw,116px);
+  line-height:.91;
+  letter-spacing:-.065em;
+  margin:0 0 30px;
+}
+.hero h1 em{color:var(--gold)}
+.hero-intro{max-width:290px}
+.hero-visual{
+  height:610px;
+  width:100%;
+  background:transparent;
+  overflow:hidden;
+  display:block;
+  position:relative;
+}
+.visual-placeholder{
+  width:100%;
+  height:100%;
+  border:0;
+  background:linear-gradient(145deg,#30212a 0%,#19171c 58%,#101014 100%);
+  align-items:flex-start;
+  justify-content:flex-end;
+  padding:0 8% 9%;
+}
+.visual-placeholder span{
+  font-size:clamp(150px,25vw,330px);
+  line-height:.75;
+  color:rgba(240,236,235,.12);
+}
+.visual-placeholder p{color:rgba(240,236,235,.65);margin:24px 0 0 8px}
+.image-note{right:8%;bottom:28px;color:var(--text)}
+.hero-index{left:9%;bottom:30px;color:var(--muted)}
+.intro-strip{border-color:var(--line)}
+.feature-links{gap:0}
+.feature-card{
+  min-height:205px;
+  background:transparent;
+  border:0;
+  border-top:1px solid var(--line);
+  padding:25px 22px 22px 0;
+}
+.feature-card+.feature-card{padding-left:22px;border-left:1px solid var(--line)}
+.feature-card:hover{border-color:var(--gold);transform:none}
+.feature-card>span,.cross-site>p{color:var(--gold)}
+.cross-site{border-color:var(--line)}
+.site-footer{border-color:var(--line)}
+@media(max-width:760px){
+  .hero{padding:58px 0 78px 7%;grid-template-columns:1fr;gap:32px;min-height:0}
+  .hero-copy{padding-right:7%}
+  .hero h1{font-size:clamp(62px,16vw,92px);margin:0 0 22px}
+  .hero-visual{height:min(118vw,560px);width:100%}
+  .visual-placeholder{padding:0 7% 12%}
+  .visual-placeholder span{font-size:clamp(170px,48vw,290px)}
+  .image-note{right:7%;bottom:20px}
+  .hero-index{left:7%;bottom:25px}
+  .feature-links{gap:0}
+  .feature-card{min-height:150px;padding:22px 0}
+  .feature-card+.feature-card{padding-left:0;border-left:0}
+}

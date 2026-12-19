@@ -7,29 +7,40 @@
 
 A fashion and runway portfolio for **Esther Ntinyari**, a fashion model, trainer and pageant panelist based in Nairobi, Kenya.
 
-The website is designed as an editorial showcase of Esther's modelling work. It brings runway appearances, fashion photography and video features together in one place, while giving visitors access to her background and professional contact details. The visual direction uses a restrained black, charcoal and off-white palette with editorial typography so the photography remains central to the experience.
+The website brings runway appearances, fashion photography and video features together with Esther's profile and professional contact details. Its editorial visual direction uses a restrained black, ivory and red palette.
 
 ## Website sections
 
 | Section | Description |
 | --- | --- |
-| **Home** | Introduces Esther and directs visitors to the main portfolio sections. |
+| **Home** | Introduces Esther and directs visitors to the portfolio sections. |
 | **Runway** | Dedicated space for runway appearances, shows and related work. |
-| **Gallery** | A visual collection of selected modelling and fashion photographs. |
+| **Gallery** | A collection of selected modelling and fashion photographs. |
 | **Videos** | A section for runway footage, fashion films and video appearances. |
-| **About** | Esther's profile, modelling background, pageant titles and judging experience. |
+| **About** | Esther's profile, pageant titles and judging experience. |
 | **Contact** | Professional enquiries, bookings and social media links. |
 
 ## Design and functionality
 
-- Responsive layouts for mobile phones, tablets and desktop screens.
+- Responsive layouts for mobile, tablet and desktop.
 - Mobile navigation and consistent page navigation.
-- Dark and light themes, with the selected theme saved in the browser.
-- Editorial typography and image-led page layouts.
+- Dark and light themes with the selected theme saved in the browser.
+- Editorial typography and image-led layouts.
 - Directory-based URLs for clean page addresses.
 - Reduced-motion preferences respected.
-- Video content prepared for user-initiated playback rather than autoplay, helping visitors control data usage.
-- Shared site configuration and JavaScript for consistent behaviour across pages.
+- Video content prepared for user-initiated playback rather than autoplay.
+- Shared site configuration and JavaScript for consistent behaviour.
+
+## Search and social sharing
+
+All six pages include page-specific titles and meta descriptions, canonical URLs, index/follow directives, Open Graph metadata and X (Twitter) large-image card metadata. Each page also includes WebPage structured data identifying the site and Esther's public professional profiles.
+
+The repository includes:
+- `robots.txt` to allow crawling and point crawlers to the sitemap.
+- `sitemap.xml` listing the six public page URLs.
+- `assets/images/social-preview.svg`, a branded 1200 × 630 social-sharing graphic.
+
+Search engines decide when and how pages appear in results; metadata and a sitemap support discovery but do not guarantee indexing or rankings. Social platforms may cache previews after the first share. The social graphic is a typographic brand asset and does not use an unapproved model photograph.
 
 ## Technology
 
@@ -38,6 +49,8 @@ The website is designed as an editorial showcase of Esther's modelling work. It 
 | HTML5 | Page structure and accessible content |
 | CSS3 | Responsive layouts, styling and themes |
 | Vanilla JavaScript | Navigation, theme switching and interactive behaviour |
+| JSON-LD / Schema.org | Structured page and profile information |
+| Open Graph and X Cards | Link-sharing previews |
 | GitHub Pages | Static website hosting |
 | GitHub Actions | Automated publishing workflow |
 
@@ -45,29 +58,22 @@ The website is designed as an editorial showcase of Esther's modelling work. It 
 
 ```text
 esther-ntinyari-runway/
-├── .github/
-│   └── workflows/
-│       └── pages.yml
-├── about/
-│   └── index.html
+├── .github/workflows/pages.yml
+├── about/index.html
 ├── assets/
-│   ├── css/
-│   │   └── style.css
+│   ├── css/style.css
 │   ├── images/
-│   │   └── favicon.svg
-│   └── js/
-│       └── main.js
-├── contact/
-│   └── index.html
-├── data/
-│   └── config.js
-├── gallery/
-│   └── index.html
-├── runway/
-│   └── index.html
-├── videos/
-│   └── index.html
-└── index.html
+│   │   ├── favicon.svg
+│   │   └── social-preview.svg
+│   └── js/main.js
+├── contact/index.html
+├── data/config.js
+├── gallery/index.html
+├── runway/index.html
+├── videos/index.html
+├── index.html
+├── robots.txt
+└── sitemap.xml
 ```
 
 ## Local preview
@@ -82,9 +88,9 @@ This is a static website and does not require a build step or package installati
 
 The repository includes a GitHub Actions workflow at `.github/workflows/pages.yml`. It publishes the repository contents to GitHub Pages when changes are pushed to the `main` branch or when the workflow is manually run.
 
-To enable publishing, open **Settings → Pages** in the repository and set **Build and deployment** to **GitHub Actions**. The site URL for this repository is:
+Enable publishing in **Settings → Pages → Build and deployment → GitHub Actions**.
 
-`https://johnchege00.github.io/esther-ntinyari-runway/`
+Website: https://johnchege00.github.io/esther-ntinyari-runway/
 
 ## Related website
 

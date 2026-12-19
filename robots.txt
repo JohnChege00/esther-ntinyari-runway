@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://johnchege00.github.io/esther-ntinyari-runway/sitemap.xml

@@ -38,7 +38,7 @@ All six pages include page-specific titles and meta descriptions, canonical URLs
 The repository includes:
 - `robots.txt` to allow crawling and point crawlers to the sitemap.
 - `sitemap.xml` listing the six public page URLs.
-- `assets/images/social-preview.svg`, a branded 1200 × 630 social-sharing graphic.
+- `assets/images/social-preview.png`, a branded 1200 × 630 social-sharing graphic.
 
 Search engines decide when and how pages appear in results; metadata and a sitemap support discovery but do not guarantee indexing or rankings. Social platforms may cache previews after the first share. The social graphic is a typographic brand asset and does not use an unapproved model photograph.
 
@@ -64,7 +64,7 @@ esther-ntinyari-runway/
 │   ├── css/style.css
 │   ├── images/
 │   │   ├── favicon.svg
-│   │   └── social-preview.svg
+│   │   └── social-preview.png
 │   └── js/main.js
 ├── contact/index.html
 ├── data/config.js

@@ -185,3 +185,43 @@
 .runway-lightbox-image{display:block;max-width:100%;max-height:calc(100% - 58px);width:auto;height:auto;object-fit:contain}
 .runway-lightbox-caption{margin:0;text-align:center;font:italic 16px "Playfair Display",serif;color:#fff}
 .runway-lightbox-close{position:absolute;top:14px;right:14px;width:44px;height:44px;border:1px solid rgba(255,255,255,.7);border-radius:50%;background:rgba(0,0,0,.45);color:#fff;font-size:30px;line-height:1;cursor:pointer;z-index:2}
+
+
+/* Keep portfolio photographs fully visible and paired across screen sizes. */
+.media-grid{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  align-items:start;
+}
+.media-card{
+  min-width:0;
+  overflow:visible;
+  background:transparent;
+}
+.media-card img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-width:100%;
+  aspect-ratio:auto;
+  object-fit:contain;
+  object-position:center;
+  background:var(--surface);
+}
+@media(max-width:760px){
+  .media-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:14px;
+  }
+  .media-card img{
+    width:100%;
+    height:auto;
+    aspect-ratio:auto;
+    object-fit:contain;
+  }
+}
+@media(max-width:420px){
+  .media-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px;
+  }
+}

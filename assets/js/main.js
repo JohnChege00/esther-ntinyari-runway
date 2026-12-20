@@ -33,4 +33,37 @@
     const target = new URL(link.href).pathname.replace(/\/$/, "");
     if (target === currentPath) link.setAttribute("aria-current", "page");
   });
+  const lightbox=document.createElement("dialog");
+  lightbox.className="runway-lightbox";
+  lightbox.setAttribute("aria-label","Photograph preview");
+  lightbox.innerHTML='<button class="runway-lightbox-close" type="button" aria-label="Close photograph">×</button><img class="runway-lightbox-image" alt=""><p class="runway-lightbox-caption"></p>';
+  document.body.append(lightbox);
+  const preview=lightbox.querySelector(".runway-lightbox-image");
+  const caption=lightbox.querySelector(".runway-lightbox-caption");
+  const openPhoto=image=>{
+    preview.src=image.currentSrc||image.src;
+    preview.alt=image.alt||"Portfolio photograph";
+    caption.textContent=image.closest("figure")?.querySelector("figcaption")?.textContent||image.alt||"";
+    lightbox.showModal();
+  };
+  document.querySelectorAll("main img").forEach(image=>{
+    image.tabIndex=0;
+    image.setAttribute("role","button");
+    image.setAttribute("aria-label","View photograph: "+(image.alt||"Portfolio photograph"));
+    image.classList.add("lightbox-trigger");
+  });
+  document.addEventListener("click",event=>{
+    const image=event.target.closest("main img.lightbox-trigger");
+    if(!image)return;
+    event.preventDefault();
+    openPhoto(image);
+  });
+  document.addEventListener("keydown",event=>{
+    const image=event.target.closest?.("main img.lightbox-trigger");
+    if(!image||(event.key!=="Enter"&&event.key!==" "))return;
+    event.preventDefault();
+    openPhoto(image);
+  });
+  lightbox.querySelector(".runway-lightbox-close").addEventListener("click",()=>lightbox.close());
+  lightbox.addEventListener("click",event=>{if(event.target===lightbox)lightbox.close();});
 })();

@@ -75,7 +75,6 @@
     const profiles=[['Instagram','https://www.instagram.com/its_nyarii/'],['TikTok','https://www.tiktok.com/@esther_miriti04'],['Facebook','https://www.facebook.com/_Esther%C2%A0miriti']];
     profiles.forEach(([label,url])=>{const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=label;a.setAttribute('aria-label',label+' profile');socials.append(a);});
     footer.append(socials);
-    footer.append(socials);
   }
 
 })();
